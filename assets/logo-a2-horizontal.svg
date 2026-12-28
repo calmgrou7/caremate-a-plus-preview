@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 849.6 252.0" width="850" height="252" role="img" aria-label="곁에노트 로고 A-2 라이트">
+<title>곁에노트 (GyeotNote) 로고 A-2</title>
+<style>@font-face{font-family:'GyeotA2';src:url(data:font/ttf;base64,AAEAAAAMAIAAAwBAR1BPU0R2THUAAATgAAAAIEdTVUK4+rj0AAAFAAAAACpPUy8yJiA8sQAAAsgAAABgY21hcJXqYWgAAAMoAAAATGdseWapGr8EAAAAzAAAAWRoZWFkMjFqMAAAAlwAAAA2aGhlYRfgEN8AAAKkAAAAJGhtdHgPSgEYAAAClAAAAA5sb2NhAMwBBwAAAlAAAAAMbWF4cAAfATQAAAIwAAAAIG5hbWUYfjMeAAADdAAAAUxwb3N0/zsAzQAABMAAAAAgAAIAQv9YBmYGbAALACEAAAEhFSEVIRUhFSERISchNSE1ITUhAgUnJCQ3ITUhFAchNSEGSvxSA4z8dAPK+xQE0Aj+4v5yAY7+jqf9n2gBJwE1HP3kA1QJATsBHgGaUspYzgMURpLckP5XjeBC96fkS0fgAAEAMAAIBr4F5AANAAABIREhFSE1IREhESERIQYM/foCuPlyArb+AAEmBAACfP5y5uYBjgNo/X4AAwA+/0AGbAZsAAMAGgAjAAAFIREhASERIwYCBiMiJgI1NBI2MzIWFhczESEABhcCMzIRECMGbP7sART+fv7wdwxqr3B4tWNjtHltrGsPeQEQ/KFGAQOLkJDAByz5JgNasv78iqMBMs/OATCigvWpAoT+jMXL/nABkAGQAAIAMAAOBr4F7AALAA8AAAEhESEVIRUhFSEVIRMhNSEGDPrkBQ78GAO8/EQD9rL5cgaOAeQECOio4Lb9SOgAAQAAAAUAgQALAK4ACAABAAAAAAAAAAAAAAAAAAYABAAAAAAAOQBVAJMAsgABAAAAAU8abca1kl8PPPUAAwgAAAAAAOFtXo4AAAAA4W1xWvkn/XwXGAi2AAAABwACAAAAAAAACAAAmAbqAEIAMAA+ADAAAAABAAAHnv4SAAAXUvkn+3gXGAABAAAAAAAAAAAAAAAAAAAAAgAEBrEDIAAFAAAFMgTOAAAAmwUyBM4AAALLAM0CjAAAAgAJAwAAAAIABAAAAAABAAAAAAAAAAAAAABDVFVTAMCswdK4B53+EgAAB50B7gAAAAEAAAAABD4FqAAAACAADAAAAAIAAAADAAAAFAADAAEAAAAUAAQAOAAAAAoACAACAAKswbF4xdDSuP//AACswbF4xdDSuP//U0BOijozLUwAAQAAAAAAAAAAAAAAAAAHAFoAAwABBAkAAAA8AAAAAwABBAkAAQAoADwAAwABBAkAAgAOAGQAAwABBAkAAwA+AHIAAwABBAkABAAoADwAAwABBAkABQAaALAAAwABBAkABgAoAMoAQwBvAHAAeQByAGkAZwBoAHQAIACpACAAMgAwADIAMwAgAEsAaQBsACAASAB5AHUAbgBnAC0AagBpAG4AUAByAGUAdABlAG4AZABhAHIAZAAgAEUAeAB0AHIAYQBCAG8AbABkAFIAZQBnAHUAbABhAHIAMQAuADMAMAA5ADsAQwBUAFUAUwA7AFAAcgBlAHQAZQBuAGQAYQByAGQALQBFAHgAdAByAGEAQgBvAGwAZABWAGUAcgBzAGkAbwBuACAAMQAuADMAMAA5AFAAcgBlAHQAZQBuAGQAYQByAGQALQBFAHgAdAByAGEAQgBvAGwAZAADAAAAAAAA/zgAzQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAKABwAHgABREZMVAAIAAQAAAAA//8AAAAAAAAAAQAAAAoAJgAoAAJERkxUAA5sYXRuABgABAAAAAD//wAAAAAAAAAAAAAAAA==) format('truetype');font-weight:100 900;font-display:block}</style>
+<defs>
+  <linearGradient id="a2_tile" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ffc79c"/><stop offset=".32" stop-color="#26b5a8"/><stop offset=".66" stop-color="#2f92da"/><stop offset="1" stop-color="#5863e4"/></linearGradient>
+  <radialGradient id="a2_glow" cx=".90" cy=".08" r=".62">
+    <stop offset="0" stop-color="#e2fbff" stop-opacity=".30"/><stop offset="1" stop-color="#e2fbff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="a2_warm" cx=".08" cy=".97" r=".72">
+    <stop offset="0" stop-color="#ffe7ca" stop-opacity=".45"/><stop offset=".5" stop-color="#ffe7ca" stop-opacity=".12"/><stop offset="1" stop-color="#ffe7ca" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="a2_rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8ee" stop-opacity=".62"/><stop offset=".42" stop-color="#fff8ee" stop-opacity=".08"/><stop offset="1" stop-color="#fff8ee" stop-opacity=".22"/></linearGradient>
+  <linearGradient id="a2_paper" x1="0" y1="0" x2=".25" y2="1">
+    <stop offset="0" stop-color="#fffefb"/><stop offset="1" stop-color="#fff2df"/>
+  </linearGradient>
+  <linearGradient id="a2_flap" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffeccf"/><stop offset="1" stop-color="#ffc27c"/>
+  </linearGradient>
+  <linearGradient id="a2_tab" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffd88c"/><stop offset="1" stop-color="#ff9f35"/>
+  </linearGradient>
+  <linearGradient id="a2_line" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#12b3a5"/><stop offset=".55" stop-color="#2f92d9"/><stop offset="1" stop-color="#5766e6"/>
+  </linearGradient>
+  <linearGradient id="a2_heart" x1="0" y1="0" x2=".8" y2="1">
+    <stop offset="0" stop-color="#ffcb7a"/><stop offset=".55" stop-color="#ffa057"/><stop offset="1" stop-color="#ff7f52"/>
+  </linearGradient>
+  <filter id="a2_shadow" x="-30%" y="-30%" width="170%" height="170%">
+    <feDropShadow dx="0" dy="11" stdDeviation="13" flood-color="#0b2350" flood-opacity=".30"/>
+  </filter>
+  <filter id="a2_flapsh" x="-40%" y="-40%" width="180%" height="180%">
+    <feDropShadow dx="-2" dy="3" stdDeviation="4" flood-color="#8a4b12" flood-opacity=".30"/>
+  </filter>
+  <filter id="a2_tabsh" x="-40%" y="-30%" width="180%" height="170%">
+    <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#6b3600" flood-opacity=".28"/>
+  </filter>
+  <clipPath id="a2_clip"><rect width="512" height="512" rx="120"/></clipPath></defs>
+<g transform="translate(14.00 14.00) scale(0.43750)">
+<g clip-path="url(#a2_clip)">
+  <rect width="512" height="512" fill="url(#a2_tile)"/>
+  <rect width="512" height="512" fill="url(#a2_warm)"/>
+  <rect width="512" height="512" fill="url(#a2_glow)"/>
+  <!-- 뒤 노트 -->
+  <g transform="rotate(-8 228 246)">
+    <rect x="114" y="92" width="228" height="308" rx="60" fill="#ffffff" fill-opacity=".30"/>
+    <rect x="114.75" y="92.75" width="226.5" height="306.5" rx="59.25" fill="none" stroke="#fff8ee" stroke-opacity=".50" stroke-width="1.5"/>
+  </g>
+  <g transform="rotate(4 296 270)">
+    <!-- 책갈피 탭 (앞 노트 뒤에서 삐져나옴) -->
+    <rect x="218" y="66" width="54" height="100" rx="20" fill="url(#a2_tab)" filter="url(#a2_tabsh)"/>
+    <rect x="228" y="74" width="10" height="46" rx="5" fill="#ffffff" opacity=".38"/>
+    <!-- 앞 노트 (오른쪽 위 모서리 접힘) -->
+    <path d="M 242 114 H 338 L 412 188 V 364 A 62 62 0 0 1 350 426 H 242 A 62 62 0 0 1 180 364 V 176 A 62 62 0 0 1 242 114 Z" fill="url(#a2_paper)" filter="url(#a2_shadow)"/>
+    <path d="M 242 115 H 337.4 L 411 187.6 V 364 A 61.2 61.2 0 0 1 350 425.2 H 242 A 61.2 61.2 0 0 1 180.8 364 V 176 A 61.2 61.2 0 0 1 242 115 Z" fill="none" stroke="#ffffff" stroke-opacity=".85" stroke-width="1.4"/>
+    <!-- 접힌 모서리 -->
+    <path d="M 338 114 L 412 188 H 338 Z" fill="url(#a2_flap)" filter="url(#a2_flapsh)"/>
+    <path d="M 338 114 L 412 188 H 338 Z" fill="none" stroke="#fff3dd" stroke-opacity=".65" stroke-width="1.2" stroke-linejoin="round"/>
+    <!-- 2줄 메모 -->
+    <rect x="220" y="196" width="132" height="26" rx="13" fill="url(#a2_line)"/>
+    <rect x="220" y="240" width="92" height="20" rx="10" fill="#d5e1f1"/>
+    <!-- 따뜻한 하트 포인트 -->
+    <g transform="translate(347 360)">
+      <path d="M0 30 C-8 22 -38 2 -38 -18 C-38 -36 -18 -42 -6 -30 C-2 -25 0 -20 0 -18 C0 -20 2 -25 6 -30 C18 -42 38 -36 38 -18 C38 2 8 22 0 30 Z" fill="url(#a2_heart)"/>
+      <ellipse cx="-17" cy="-22" rx="9" ry="5" fill="#ffffff" opacity=".55" transform="rotate(-30 -17 -22)"/>
+    </g>
+  </g>
+  <rect x="2" y="2" width="508" height="508" rx="118" fill="none" stroke="url(#a2_rim)" stroke-width="4"/></g></g>
+<text transform="translate(288.00 179.00)" x="0" y="0" font-family="GyeotA2" font-size="150" letter-spacing="-4.8" fill="#213150">곁에노트</text>
+<circle cx="822.60" cy="178.00" r="13.00" fill="url(#a2_tab)"/>
+</svg>

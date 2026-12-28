@@ -1,0 +1,33 @@
+{
+  "name": "곁에노트 · 나의 컨디션 메모",
+  "short_name": "곁에노트",
+  "description": "곁에노트(GyeotNote) — 컨디션·증상·복약·진료 메모를 날짜별로 정리하는 개인 메모 도구. 의료·진단·처방 도구가 아닙니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f9ff",
+  "theme_color": "#227c84",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
